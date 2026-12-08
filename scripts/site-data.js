@@ -33,14 +33,21 @@ const PALETTES = [
   ["#7a3a1f", "#4a1a0f"], ["#3a5a7a", "#12253a"], ["#5a7a1f", "#2f4a0f"],
   ["#6b1f5a", "#3a0f33"]
 ];
+/* Poster covers: source files under themes/cdhl/source/img/covers act as the
+   coverage manifest; the public URL points at the R2 CDN (data/site.json
+   assetBase) when set, otherwise local /img/covers paths. */
+const ASSET_BASE = SITE.assetBase || "";
+
 dramas.forEach(function (d, i) {
   if (!d.color) d.color = PALETTES[(i * 3 + d.year) % PALETTES.length];
   if (HAS_COVER_DIR) {
+    let coverPath = null;
     if (fs.existsSync(path.join(COVER_DIR, d.slug + ".jpg"))) {
-      d.cover = "/img/covers/" + d.slug + ".jpg";
+      coverPath = "/covers/" + d.slug + ".jpg";
     } else if (fs.existsSync(path.join(COVER_DIR, d.slug + ".png"))) {
-      d.cover = "/img/covers/" + d.slug + ".png";
+      coverPath = "/covers/" + d.slug + ".png";
     }
+    if (coverPath) d.cover = ASSET_BASE ? ASSET_BASE + coverPath : "/img" + coverPath;
   }
   if (!d.country) d.country = "China";
   if (!d.status) d.status = "Completed";

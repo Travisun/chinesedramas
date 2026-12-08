@@ -4,7 +4,7 @@ var cfg = page.cfg || {};
 var d = page.drama || null;
 var SITE_URL = (cfg.url || "https://chinesedramas.bg5.net").replace(/\/$/, "");
 var SITE_NAME = "Chinese Dramas";
-var abs = function (p) { return SITE_URL + p; };
+var abs = function (p) { return /^https?:\/\//.test(p) ? p : SITE_URL + p; };
 
 /* --- per-page title / description / canonical / og:image --- */
 var title, description, canonicalPath, ogImage, kw;
