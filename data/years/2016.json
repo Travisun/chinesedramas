@@ -1,0 +1,1433 @@
+[
+  {
+    "slug": "yu-jian-wang-li-chuan",
+    "title": "Remembering Lichuan",
+    "nativeTitle": "遇见王沥川",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Sep 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 38,
+    "genres": [
+      "Urban",
+      "Romance"
+    ],
+    "network": [
+      "Anhui TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 8.2,
+    "cast": [
+      "Gao Yixiang",
+      "Jiao Junyan"
+    ],
+    "synopsis": [
+      "A Swiss-Chinese architect and a Kunming translator love each other through cancer, separation and a four-year silence — the cult romance that turned 'Wang Lichuan' into shorthand for unforgettable love."
+    ],
+    "highlights": [
+      "Douban 8.2 — the era's most beloved underrated romance",
+      "Godfrey Gao's Mandarin-language masterpiece"
+    ],
+    "color": [
+      "#5a7a1f",
+      "#2f4a0f"
+    ],
+    "tmdbId": null,
+    "rank": 1
+  },
+  {
+    "slug": "zui-hao-de-wo-men",
+    "title": "With You",
+    "nativeTitle": "最好的我们",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Apr 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 24,
+    "genres": [
+      "Youth",
+      "Campus"
+    ],
+    "network": [
+      "iQIYI (web)"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 8,
+    "cast": [
+      "Liu Haoran",
+      "Tan Songyun"
+    ],
+    "synopsis": [
+      "One classroom, three years, and the boy who sits one desk away — the web series that defined honest Chinese campus youth."
+    ],
+    "highlights": [
+      "Douban 8.0 — the gold standard of youth web dramas",
+      "Liu Haoran and Tan Songyun's iconic pairing"
+    ],
+    "color": [
+      "#7a1f2b",
+      "#4a0f16"
+    ],
+    "tmdbId": null,
+    "rank": 2
+  },
+  {
+    "slug": "yu-zui",
+    "title": "Yu Zui",
+    "nativeTitle": "余罪",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "May 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 12,
+    "genres": [
+      "Crime",
+      "Web Drama"
+    ],
+    "network": [
+      "iQIYI (web)"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7.8,
+    "cast": [
+      "Zhang Yishan",
+      "Chang Rong"
+    ],
+    "synopsis": [
+      "A street-smart police academy reject goes undercover into a drug ring with nothing but nerve — Zhang Yishan's feral breakout made it the year's most-binged web drama."
+    ],
+    "highlights": [
+      "Zhang Yishan's career-defining role",
+      "Season one broke iQIYI binge records"
+    ],
+    "color": [
+      "#4a2b7a",
+      "#1f0f4a"
+    ],
+    "tmdbId": null,
+    "rank": 3
+  },
+  {
+    "slug": "gui-chui-deng-zhi-jing-jue-gu-cheng",
+    "title": "Candle in the Tomb",
+    "nativeTitle": "鬼吹灯之精绝古城",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Dec 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 21,
+    "genres": [
+      "Adventure",
+      "Web Drama"
+    ],
+    "network": [
+      "Tencent Video"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7.9,
+    "cast": [
+      "Jin Dong",
+      "Joe Chen",
+      "Zhao Da"
+    ],
+    "synopsis": [
+      "Hu Bayi and Shirley Yang follow an ancient curse into the Taklamakan's ghost city — the first Ghost Blows Out the Light adaptation with real production values."
+    ],
+    "highlights": [
+      "The most faithful Daomu adaptation to date",
+      "Jin Dong's Hu Bayi remains the fan favorite"
+    ],
+    "color": [
+      "#3a5a7a",
+      "#12253a"
+    ],
+    "tmdbId": null,
+    "rank": 4
+  },
+  {
+    "slug": "yi-ba-qing",
+    "title": "A Touch of Green",
+    "nativeTitle": "一把青",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Jan 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 31,
+    "genres": [
+      "Period",
+      "War"
+    ],
+    "network": [
+      "PTS (Taiwan)"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 8.9,
+    "cast": [
+      "Janine Chang",
+      "Blue Lan",
+      "Wingle Chen"
+    ],
+    "synopsis": [
+      "Taiwan's 31-episode epic of three Air Force wives from 1945 to the 1980s — love, exile and the price of history, told entirely through women who wait."
+    ],
+    "highlights": [
+      "Douban 8.9 — the decade's finest Taiwan period drama"
+    ],
+    "color": [
+      "#176b4c",
+      "#0f4a35"
+    ],
+    "tmdbId": null,
+    "rank": 5
+  },
+  {
+    "slug": "huan-le-song",
+    "title": "Ode to Joy",
+    "nativeTitle": "欢乐颂",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Apr 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 42,
+    "genres": [
+      "Urban",
+      "Drama"
+    ],
+    "network": [
+      "Dragon TV",
+      "Zhejiang TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7.5,
+    "cast": [
+      "Liu Tao",
+      "Jiang Xin",
+      "Wang Ziwen",
+      "Yang Zi",
+      "Qiao Xin"
+    ],
+    "synopsis": [
+      "Five women on one Shanghai floor — executive, imports queen, rich-girl, small-town striver, innocent — navigate work, money and men. The year's biggest cultural conversation."
+    ],
+    "highlights": [
+      "The defining female-ensemble drama of the 2010s",
+      "Spawned an equally rated 2017 sequel"
+    ],
+    "color": [
+      "#7a5a1f",
+      "#4a320f"
+    ],
+    "tmdbId": null,
+    "rank": 6
+  },
+  {
+    "slug": "xiao-bie-li",
+    "title": "A Love for Separation",
+    "nativeTitle": "小别离",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Aug 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 45,
+    "genres": [
+      "Family",
+      "Drama"
+    ],
+    "network": [
+      "Dragon TV",
+      "BTV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7.9,
+    "cast": [
+      "Huang Lei",
+      "Hai Qing",
+      "Zhang Zifeng"
+    ],
+    "synopsis": [
+      "Three Beijing families argue about sending their kids abroad — middle-class anxiety, exam pressure and love, exactly as lived."
+    ],
+    "highlights": [
+      "The definitive drama about Chinese education anxiety"
+    ],
+    "color": [
+      "#7a3a1f",
+      "#4a1a0f"
+    ],
+    "tmdbId": null,
+    "rank": 7
+  },
+  {
+    "slug": "zhong-guo-shi-guan-xi",
+    "title": "Chinese Relationship",
+    "nativeTitle": "中国式关系",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Sep 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 36,
+    "genres": [
+      "Urban",
+      "Drama"
+    ],
+    "network": [
+      "Dragon TV",
+      "BTV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7,
+    "cast": [
+      "Chen Jianbin",
+      "Ma Yili"
+    ],
+    "synopsis": [
+      "A government official loses everything and rebuilds in the private economy — Chen Jianbin's dry, furious comedy of manners about how China actually works."
+    ],
+    "highlights": [
+      "Chen Jianbin and Ma Yili's reunion after 'Chinese Divorce'"
+    ],
+    "color": [
+      "#6b1f5a",
+      "#3a0f33"
+    ],
+    "tmdbId": null,
+    "rank": 8
+  },
+  {
+    "slug": "fa-yi-qin-ming",
+    "title": "Medical Examiner Dr. Qin",
+    "nativeTitle": "法医秦明",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Oct 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 20,
+    "genres": [
+      "Crime",
+      "Web Drama"
+    ],
+    "network": [
+      "Sohu"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7.1,
+    "cast": [
+      "Zhang Ruoyun",
+      "Jiao Junyan",
+      "Li Xian"
+    ],
+    "synopsis": [
+      "A forensic examiner, a crime-scene cop and a lab assistant dissect the dead to speak for them — adapted from the real examiner Qin Ming's memoirs."
+    ],
+    "highlights": [
+      "Zhang Ruoyun's pre-'Joy of Life' crime hit"
+    ],
+    "color": [
+      "#2b4a7a",
+      "#0f1f4a"
+    ],
+    "tmdbId": null,
+    "rank": 9
+  },
+  {
+    "slug": "wei-wei-yi-xiao-hen-qing-cheng",
+    "title": "Love O2O",
+    "nativeTitle": "微微一笑很倾城",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Aug 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 30,
+    "genres": [
+      "Campus",
+      "Romance"
+    ],
+    "network": [
+      "Jiangsu TV",
+      "Dragon TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 6.9,
+    "cast": [
+      "Yang Yang",
+      "Zheng Shuang"
+    ],
+    "synopsis": [
+      "Two gaming aces fall for each other online, then meet in reality — Gu Man's lightest, most-watched campus romance."
+    ],
+    "highlights": [
+      "2016's highest-rated summer romance",
+      "Yang Yang's career peak as Xiao Nai"
+    ],
+    "color": [
+      "#1f7a5a",
+      "#0f4a35"
+    ],
+    "tmdbId": null,
+    "rank": 10
+  },
+  {
+    "slug": "ru-guo-woniu-you-ai-qing",
+    "title": "When a Snail Falls in Love",
+    "nativeTitle": "如果蜗牛有爱情",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Oct 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 21,
+    "genres": [
+      "Crime",
+      "Romance"
+    ],
+    "network": [
+      "Dragon TV",
+      "Tencent"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7,
+    "cast": [
+      "Wang Kai",
+      "Wang Ziwen"
+    ],
+    "synopsis": [
+      "A criminal profiler and his slow-talking junior detective chase a trafficking ring — crime procedural with a warm heartbeat, from the authors of 'Love Me If You Dare'."
+    ],
+    "highlights": [
+      "Wang Kai's post-'Disguiser' crime lead"
+    ],
+    "color": [
+      "#5a7a1f",
+      "#2f4a0f"
+    ],
+    "tmdbId": null,
+    "rank": 11
+  },
+  {
+    "slug": "nv-yi-ming-fei-zhuan",
+    "title": "The Imperial Doctress",
+    "nativeTitle": "女医明妃传",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Feb 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 50,
+    "genres": [
+      "Historical",
+      "Romance"
+    ],
+    "network": [
+      "Dragon TV",
+      "Jiangsu TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 6.9,
+    "cast": [
+      "Liu Shishi",
+      "Wallace Huo",
+      "Huang Xuan"
+    ],
+    "synopsis": [
+      "Ming dynasty's real female physician Tan Yunxian fights guild rules, palace politics and two princes' hearts to practice medicine."
+    ],
+    "highlights": [
+      "Liu Shishi's historical-medicine showcase"
+    ],
+    "color": [
+      "#7a1f2b",
+      "#4a0f16"
+    ],
+    "tmdbId": null,
+    "rank": 12
+  },
+  {
+    "slug": "lao-jiu-men",
+    "title": "The Mystic Nine",
+    "nativeTitle": "老九门",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Jul 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 48,
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "network": [
+      "Dragon TV",
+      "iQIYI"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 6.6,
+    "cast": [
+      "William Chan",
+      "Zhang Yixing",
+      "Zhao Liying"
+    ],
+    "synopsis": [
+      "The Daomu universe prequel: Changsha's nine great families fight a Japanese mine-curse in 1930s — full of graves, opera and Zhang Yixing's Er Yuehong."
+    ],
+    "highlights": [
+      "iQIYI's first 10-billion-view web drama",
+      "Zhang Yixing's Er Yuehong spinoff became its own phenomenon"
+    ],
+    "color": [
+      "#4a2b7a",
+      "#1f0f4a"
+    ],
+    "tmdbId": null,
+    "rank": 13
+  },
+  {
+    "slug": "ma-que",
+    "title": "Sparrow",
+    "nativeTitle": "麻雀",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Sep 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 61,
+    "genres": [
+      "Spy",
+      "Drama"
+    ],
+    "network": [
+      "Hunan TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 6.4,
+    "cast": [
+      "Li Yifeng",
+      "Zhou Dongyu",
+      "Zhang Ruoyun"
+    ],
+    "synopsis": [
+      "A Communist agent embedded in Wang Jingwei's intelligence bureau watches his best friend die at the same desk — the year's biggest spy hit."
+    ],
+    "highlights": [
+      "Zhang Ruoyun's breakout villain turn",
+      "61 episodes of ratings dominance"
+    ],
+    "color": [
+      "#3a5a7a",
+      "#12253a"
+    ],
+    "tmdbId": null,
+    "rank": 14
+  },
+  {
+    "slug": "yan-zhi",
+    "title": "Rouge",
+    "nativeTitle": "胭脂",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Sep 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 45,
+    "genres": [
+      "Spy",
+      "Drama"
+    ],
+    "network": [
+      "Dragon TV",
+      "Zhejiang TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 5.8,
+    "cast": [
+      "Zhao Liying",
+      "Lu Yi"
+    ],
+    "synopsis": [
+      "A military Academy trainee becomes China's first female counter-intelligence agent in 1937 Shanghai."
+    ],
+    "highlights": [
+      "Zhao Liying's spy-drama detour"
+    ],
+    "color": [
+      "#176b4c",
+      "#0f4a35"
+    ],
+    "tmdbId": null,
+    "rank": 15
+  },
+  {
+    "slug": "qing-yun-zhi",
+    "title": "Noble Aspirations",
+    "nativeTitle": "诛仙青云志",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Jul 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 58,
+    "genres": [
+      "Fantasy",
+      "Xianxia"
+    ],
+    "network": [
+      "Hunan TV",
+      "Tencent"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 5.2,
+    "cast": [
+      "Li Yifeng",
+      "Zhao Liying",
+      "Yang Zi"
+    ],
+    "synopsis": [
+      "Zhu Xian's Zhang Xiaofan splits between righteousness and the demon girl who understands him — the year's biggest IP fantasy gamble."
+    ],
+    "highlights": [
+      "First xianxia built on a 10-billion-yuan IP"
+    ],
+    "color": [
+      "#7a5a1f",
+      "#4a320f"
+    ],
+    "tmdbId": null,
+    "rank": 16
+  },
+  {
+    "slug": "jin-xiu-wei-yang",
+    "title": "The Princess Weiyoung",
+    "nativeTitle": "锦绣未央",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Nov 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 54,
+    "genres": [
+      "Palace",
+      "Revenge"
+    ],
+    "network": [
+      "Dragon TV",
+      "BTV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 5.2,
+    "cast": [
+      "Tang Yan",
+      "Luo Jin"
+    ],
+    "synopsis": [
+      "A massacred princess lives as her enemy's daughter and climbs the Northern Liang court for revenge — the drama where Tang Yan met Luo Jin."
+    ],
+    "highlights": [
+      "Tang Yan and Luo Jin's real-life love story"
+    ],
+    "color": [
+      "#7a3a1f",
+      "#4a1a0f"
+    ],
+    "tmdbId": null,
+    "rank": 17
+  },
+  {
+    "slug": "qin-ai-de-fan-yi-guan",
+    "title": "Les Interprètes",
+    "nativeTitle": "亲爱的翻译官",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "May 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 44,
+    "genres": [
+      "Urban",
+      "Romance"
+    ],
+    "network": [
+      "Hunan TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 6,
+    "cast": [
+      "Yang Mi",
+      "Huang Xuan"
+    ],
+    "synopsis": [
+      "A stubborn interpreter student and her ruthless mentor fight across French booths and Alpine internships — the year's most-watched workplace romance."
+    ],
+    "highlights": [
+      "First drama set in the interpreting profession"
+    ],
+    "color": [
+      "#6b1f5a",
+      "#3a0f33"
+    ],
+    "tmdbId": null,
+    "rank": 18
+  },
+  {
+    "slug": "li-ming-jue-zhan",
+    "title": "Dawn Assault",
+    "nativeTitle": "黎明决战",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Sep 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 32,
+    "genres": [
+      "Crime",
+      "Period"
+    ],
+    "network": [
+      "Dragon TV",
+      "BTV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 6.5,
+    "cast": [
+      "Liu Shishi",
+      "Wang Qianyuan"
+    ],
+    "synopsis": [
+      "1946 Harbin: the new public-security bureau fights gangs, spies and the KMT underground — noir-styled republican crime drama."
+    ],
+    "highlights": [
+      "Wang Qianyuan's steely bureau-chief role"
+    ],
+    "color": [
+      "#2b4a7a",
+      "#0f1f4a"
+    ],
+    "tmdbId": null,
+    "rank": 19
+  },
+  {
+    "slug": "hai-tang-yi-jiu",
+    "title": "As Ever",
+    "nativeTitle": "海棠依旧",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Jul 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 41,
+    "genres": [
+      "Biography",
+      "Historical"
+    ],
+    "network": [
+      "CCTV-1"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7.6,
+    "cast": [
+      "Sun Weimin",
+      "Tang Guoqiang"
+    ],
+    "synopsis": [
+      "Zhou Enlai's twenty-seven years of statecraft and personal sacrifice, told from his front seat of history."
+    ],
+    "highlights": [
+      "CCTV-1's acclaimed Zhou Enlai biography"
+    ],
+    "color": [
+      "#1f7a5a",
+      "#0f4a35"
+    ],
+    "tmdbId": null,
+    "rank": 20
+  },
+  {
+    "slug": "jue-ming-hou-wei-shi",
+    "title": "Rear Guard to the Death",
+    "nativeTitle": "绝命后卫师",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Oct 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 30,
+    "genres": [
+      "War",
+      "Drama"
+    ],
+    "network": [
+      "CCTV-1"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 6.5,
+    "cast": [
+      "Zhang Tong"
+    ],
+    "synopsis": [
+      "The real 34th Red Army Division that covered the Long March's crossing at Xiangjiang and died to the last man."
+    ],
+    "highlights": [
+      "CCTV-1's Xiangjiang River tribute"
+    ],
+    "color": [
+      "#5a7a1f",
+      "#2f4a0f"
+    ],
+    "tmdbId": null,
+    "rank": 21
+  },
+  {
+    "slug": "luo-zi-he-jin-zi",
+    "title": "The Mule and the Gold",
+    "nativeTitle": "骡子和金子",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Oct 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 31,
+    "genres": [
+      "Period",
+      "Drama"
+    ],
+    "network": [
+      "CCTV-8"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 6.5,
+    "cast": [
+      "Fu Dalong"
+    ],
+    "synopsis": [
+      "A mule driver accidentally carries the Red Army's gold across provinces and delivers every ingot — folk legend as morality tale."
+    ],
+    "highlights": [
+      "Fu Dalong's folk-epic lead"
+    ],
+    "color": [
+      "#7a1f2b",
+      "#4a0f16"
+    ],
+    "tmdbId": null,
+    "rank": 22
+  },
+  {
+    "slug": "ju-lun-2",
+    "title": "The Great Wheel II",
+    "nativeTitle": "巨轮II",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Aug 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 40,
+    "genres": [
+      "Business",
+      "Family"
+    ],
+    "network": [
+      "TVB (Hong Kong)"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 6.8,
+    "cast": [
+      "Ruco Chan",
+      "Kristal Tin",
+      "Edwin Siu"
+    ],
+    "synopsis": [
+      "The watch-building brothers face the mainland market's new rules and their own children's ambitions."
+    ],
+    "highlights": [
+      "TVB's 2016 anniversary sequel"
+    ],
+    "color": [
+      "#4a2b7a",
+      "#1f0f4a"
+    ],
+    "tmdbId": null,
+    "rank": 23
+  },
+  {
+    "slug": "cheng-zhai-ying-xiong",
+    "title": "A Fist Within Four Walls",
+    "nativeTitle": "城寨英雄",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Aug 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 25,
+    "genres": [
+      "Period",
+      "Action"
+    ],
+    "network": [
+      "TVB (Hong Kong)"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7.4,
+    "cast": [
+      "Ruco Chan",
+      "Grace Wong",
+      "Tony Hung"
+    ],
+    "synopsis": [
+      "1950s Kowloon Walled City: dentists, tanners and kung-fu masters fight the triads squeezing their eight streets."
+    ],
+    "highlights": [
+      "TVB's highest-rated 2016 drama"
+    ],
+    "color": [
+      "#3a5a7a",
+      "#12253a"
+    ],
+    "tmdbId": null,
+    "rank": 24
+  },
+  {
+    "slug": "lv-zheng-qiang-ren",
+    "title": "Law dis-Order",
+    "nativeTitle": "律政强人",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Sep 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 28,
+    "genres": [
+      "Legal",
+      "Drama"
+    ],
+    "network": [
+      "TVB (Hong Kong)"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7.5,
+    "cast": [
+      "Alex Fong Chung-sun",
+      "Liu Kai-chi"
+    ],
+    "synopsis": [
+      "Two legal titans war over Hong Kong's biggest firm — succession, ethics and shareholder votes as courtroom weapons."
+    ],
+    "highlights": [
+      "Liu Kai-chi anchors the antagonist side"
+    ],
+    "color": [
+      "#176b4c",
+      "#0f4a35"
+    ],
+    "tmdbId": null,
+    "rank": 25
+  },
+  {
+    "slug": "nv-bu-qiang-da-tian-bu-rong",
+    "title": "A Woman Must Be Strong",
+    "nativeTitle": "女不强大天不容",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Apr 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 40,
+    "genres": [
+      "Urban",
+      "Drama"
+    ],
+    "network": [
+      "Dragon TV",
+      "Anhui TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 6,
+    "cast": [
+      "Hai Qing",
+      "Chen Xiao"
+    ],
+    "synopsis": [
+      "A newspaper reporter fights her paper's decline, her marriage's collapse and the internet's rise."
+    ],
+    "highlights": [
+      "Hai Qing's media-industry drama"
+    ],
+    "color": [
+      "#7a5a1f",
+      "#4a320f"
+    ],
+    "tmdbId": null,
+    "rank": 26
+  },
+  {
+    "slug": "ai-ren-de-huang-yan",
+    "title": "Lover's Lies",
+    "nativeTitle": "爱人的谎言",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Jan 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 54,
+    "genres": [
+      "Family",
+      "Romance"
+    ],
+    "network": [
+      "Zhejiang TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 5,
+    "cast": [
+      "Jia Qing",
+      "Zhang Xiaochen"
+    ],
+    "synopsis": [
+      "A girl steals another's identity to survive, then spends decades paying for it — long-form melodrama's last ratings gasp."
+    ],
+    "highlights": [
+      "54-episode family melodrama"
+    ],
+    "color": [
+      "#7a3a1f",
+      "#4a1a0f"
+    ],
+    "tmdbId": null,
+    "rank": 27
+  },
+  {
+    "slug": "xuan-feng-shao-nv-2",
+    "title": "Whirlwind Girl 2",
+    "nativeTitle": "旋风少女2",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Jul 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 30,
+    "genres": [
+      "Youth",
+      "Sports"
+    ],
+    "network": [
+      "Hunan TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 5.2,
+    "cast": [
+      "An Yuexi",
+      "Ji Chang-wook"
+    ],
+    "synopsis": [
+      "Baicaofeng rebuilds the taekwondo club after its champion leaves — new coach, same dream."
+    ],
+    "highlights": [
+      "Ji Chang-wook's mainland TV debut"
+    ],
+    "color": [
+      "#6b1f5a",
+      "#3a0f33"
+    ],
+    "tmdbId": null,
+    "rank": 28
+  },
+  {
+    "slug": "xin-bian-cheng-lang-zi",
+    "title": "Bordertown Wanderer (New)",
+    "nativeTitle": "新边城浪子",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Jul 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 40,
+    "genres": [
+      "Wuxia"
+    ],
+    "network": [
+      "Regional syndication"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 5.5,
+    "cast": [
+      "Zhu Yilong",
+      "Zhang Xinyu"
+    ],
+    "synopsis": [
+      "Gu Long's Fu Hongxue before the legend: a boy raised for one revenge walks into the town that raised his enemy."
+    ],
+    "highlights": [
+      "Zhu Yilong's early wuxia lead"
+    ],
+    "color": [
+      "#2b4a7a",
+      "#0f1f4a"
+    ],
+    "tmdbId": null,
+    "rank": 29
+  },
+  {
+    "slug": "qing-qiu-hu-chuan-shuo",
+    "title": "Fox in the Screen",
+    "nativeTitle": "青丘狐传说",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Feb 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 40,
+    "genres": [
+      "Fantasy",
+      "Romance"
+    ],
+    "network": [
+      "Hunan TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 5.5,
+    "cast": [
+      "Guli Nazha",
+      "Jiang Jinfu",
+      "Jin Chen"
+    ],
+    "synopsis": [
+      "Liaozhai's fox spirits fall in love with mortals across six linked tales — Yu Zheng's anthology fantasy."
+    ],
+    "highlights": [
+      "Anthology format with Nazha's fox queen"
+    ],
+    "color": [
+      "#1f7a5a",
+      "#0f4a35"
+    ],
+    "tmdbId": null,
+    "rank": 30
+  },
+  {
+    "slug": "huan-cheng",
+    "title": "Ice Fantasy",
+    "nativeTitle": "幻城",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Jul 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 62,
+    "genres": [
+      "Fantasy"
+    ],
+    "network": [
+      "Hunan TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 3,
+    "cast": [
+      "Feng Shaofeng",
+      "Victoria Song"
+    ],
+    "synopsis": [
+      "Two ice-princes inherit a frozen kingdom's war — Guo Jingming's mega-budget CGI gamble that became 2016's most-discussed flop."
+    ],
+    "highlights": [
+      "The year's biggest-budget fantasy flop"
+    ],
+    "color": [
+      "#5a7a1f",
+      "#2f4a0f"
+    ],
+    "tmdbId": null,
+    "rank": 31
+  },
+  {
+    "slug": "shi-wu-nian-deng-dai-hou-niao",
+    "title": "Fifteen Years to Wait for Migratory Birds",
+    "nativeTitle": "十五年等待候鸟",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Mar 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 36,
+    "genres": [
+      "Youth",
+      "Romance"
+    ],
+    "network": [
+      "Hunan TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 6.5,
+    "cast": [
+      "Zhang Ruoyun",
+      "Sun Yi"
+    ],
+    "synopsis": [
+      "A girl loves her best friend for fifteen years without saying it — quiet youth melodrama with Zhang Ruoyun's gentlest role."
+    ],
+    "highlights": [
+      "Zhang Ruoyun's pre-'Sparrow' youth hit"
+    ],
+    "color": [
+      "#7a1f2b",
+      "#4a0f16"
+    ],
+    "tmdbId": null,
+    "rank": 32
+  },
+  {
+    "slug": "ji-mo-kong-ting-chun-yu-wan",
+    "title": "Chronicle of Life",
+    "nativeTitle": "寂寞空庭春欲晚",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Feb 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 40,
+    "genres": [
+      "Palace",
+      "Romance"
+    ],
+    "network": [
+      "Zhejiang TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 5.4,
+    "cast": [
+      "Liu Kaiwei",
+      "Zheng Shuang"
+    ],
+    "synopsis": [
+      "Kangxi's real consort Liangfei imagined as a romance with the young emperor — palace melodrama in spring palette."
+    ],
+    "highlights": [
+      "Zheng Shuang's palace-era lead"
+    ],
+    "color": [
+      "#4a2b7a",
+      "#1f0f4a"
+    ],
+    "tmdbId": null,
+    "rank": 33
+  },
+  {
+    "slug": "ji-mao-fei-shang-tian",
+    "title": "Feathers Flying to the Sky",
+    "nativeTitle": "鸡毛飞上天",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "Mar 2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 55,
+    "genres": [
+      "Business",
+      "Drama"
+    ],
+    "network": [
+      "Zhejiang TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 8.1,
+    "cast": [
+      "Zhang Yi",
+      "Yin Tao"
+    ],
+    "synopsis": [
+      "An orphan raised by a peddler builds a Yiwu trading empire from chicken feathers to global logistics, with Yin Tao's Luo Yuzhu as the partner who outthinks him at every turn."
+    ],
+    "highlights": [
+      "Douban 8.1 — the Yiwu merchant saga",
+      "Zhang Yi and Yin Tao's award-winning pairing"
+    ],
+    "color": [
+      "#3a5a7a",
+      "#12253a"
+    ],
+    "tmdbId": null,
+    "rank": 34
+  },
+  {
+    "slug": "he-nan-sheng-niang",
+    "title": "The Three Heroes and Two Jars",
+    "nativeTitle": "异镇",
+    "year": 2016,
+    "country": "China",
+    "releaseLabel": "2016",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 42,
+    "genres": [
+      "Period",
+      "Drama"
+    ],
+    "network": [
+      "Regional syndication"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 6.5,
+    "cast": [
+      "Lin Yongjian",
+      "Yao Gang"
+    ],
+    "synopsis": [
+      "An anti-Japanese comedy-of-errors in a town where every villager is hiding something — Lin Yongjian's wry period ensemble."
+    ],
+    "highlights": [
+      "Lin Yongjian's 2016 period hit"
+    ],
+    "color": [
+      "#176b4c",
+      "#0f4a35"
+    ],
+    "tmdbId": null,
+    "rank": 35
+  }
+]

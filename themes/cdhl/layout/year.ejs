@@ -1,0 +1,146 @@
+<% /* Annual list page — one curated yearly list of recommended dramas */ %>
+<section class="hero slim year-hero">
+  <div class="container">
+    <p class="hero-eyebrow">ANNUAL RECOMMENDED LIST · <%= page.yearInfo.year %></p>
+    <h1><%= page.yearInfo.headline %></h1>
+    <p class="hero-sub"><%= page.yearInfo.summary %></p>
+    <div class="year-facts">
+      <span class="fact"><b><%= page.count %></b> dramas on the list</span>
+      <span class="fact"><b><%= page.ranked.filter(function(d){return d.douban;}).length %></b> with Douban ratings</span>
+      <span class="fact"><b>Updated</b> Dec 2026</span>
+    </div>
+    <p class="ranking-note"><%= page.yearInfo.rankingNote %></p>
+  </div>
+</section>
+
+<section class="section list-section">
+  <div class="container">
+
+    <% page.ranked.forEach(function(d){ %>
+    <article class="list-item" id="<%= d.slug %>">
+      <div class="li-poster" style="background:linear-gradient(160deg,<%= d.color[0] %>,<%= d.color[1] %>)">
+        <% if (d.rank) { %><span class="li-rank"><%= d.rank %></span><% } %>
+        <% if (d.cover) { %>
+        <img class="li-cover" src="<%= d.cover %>" alt="<%= d.nativeTitle %> poster" loading="lazy">
+        <% } else { %>
+        <span class="li-native"><%= d.nativeTitle %></span>
+        <% } %>
+      </div>
+      <div class="li-body">
+        <header class="li-head">
+          <div class="li-title-row">
+            <h2><%= d.title %></h2>
+            <% if (d.douban) { %><span class="score-pill">★ <%= d.douban.toFixed(1) %> <small>Douban</small></span>
+            <% } else { %><span class="score-pill na">Not yet rated</span><% } %>
+          </div>
+          <p class="li-native-line">
+            <span lang="zh-CN"><%= d.nativeTitle %></span>
+            <% if (d.officialEnglish) { %> · <em><%= d.officialEnglish %></em>
+            <% } else if (d.titleLiteral) { %> · <em>“<%= d.titleLiteral %>”</em><% } %>
+            <% if (d.episodes) { %> · <%= d.episodes %> episodes<% } %>
+          </p>
+          <p class="li-meta">
+            <span class="meta-bit"><%= d.releaseLabel %></span>
+            <span class="meta-bit"><%= d.network.join(', ') %></span>
+            <span class="meta-bit"><%= d.genres.join(', ') %></span>
+            <span class="meta-bit"><%= d.country %></span>
+            <% if (d.cast && d.cast.length) { %><span class="meta-bit cast">Starring: <%= Array.isArray(d.cast) ? d.cast.join(', ') : d.cast %></span><% } %>
+            <% if (d.heat) { %><span class="meta-bit heat">Peak heat <%= d.heat.toLocaleString('en-US') %></span><% } %>
+          </p>
+          <% if (d.badges && d.badges.length) { %>
+          <p class="li-badges">
+            <% d.badges.forEach(function(b){ %><span class="badge"><%= b %></span><% }); %>
+          </p>
+          <% } %>
+        </header>
+
+        <div class="li-synopsis">
+          <% d.synopsis.forEach(function(p){ %><p><%= p %></p><% }); %>
+        </div>
+
+        <div class="li-extra">
+          <div class="li-watch">
+            <h3>Where to watch</h3>
+            <p>
+              <% d.international.forEach(function(w, i){ %><span class="w-plat"><%= w.platform %></span><% }); %>
+              <span class="w-plat domestic"><%= d.network.join(' / ') %></span>
+            </p>
+          </div>
+          <div class="li-highlights">
+            <h3>Key numbers</h3>
+            <ul>
+              <% d.highlights.slice(0, 3).forEach(function(h){ %><li><%= h %></li><% }); %>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </article>
+    <% }); %>
+
+    <% if (page.extra && page.extra.length) { %>
+    <div class="extra-head">
+      <h2>Also worth your time</h2>
+      <p>Beyond the ranked top 10 — the year's other notable releases.</p>
+    </div>
+    <% page.extra.forEach(function(d){ %>
+    <article class="list-item compact" id="<%= d.slug %>">
+      <div class="li-poster" style="background:linear-gradient(160deg,<%= d.color[0] %>,<%= d.color[1] %>)">
+        <% if (d.cover) { %>
+        <img class="li-cover" src="<%= d.cover %>" alt="<%= d.nativeTitle %> poster" loading="lazy">
+        <% } else { %>
+        <span class="li-native"><%= d.nativeTitle %></span>
+        <% } %>
+      </div>
+      <div class="li-body">
+        <header class="li-head">
+          <div class="li-title-row">
+            <h2><%= d.title %></h2>
+            <% if (d.douban) { %><span class="score-pill">★ <%= d.douban.toFixed(1) %> <small>Douban</small></span>
+            <% } else { %><span class="score-pill na">Not yet rated</span><% } %>
+          </div>
+          <p class="li-native-line">
+            <span lang="zh-CN"><%= d.nativeTitle %></span>
+            <% if (d.officialEnglish) { %> · <em><%= d.officialEnglish %></em>
+            <% } else if (d.titleLiteral) { %> · <em>“<%= d.titleLiteral %>”</em><% } %>
+            <% if (d.episodes) { %> · <%= d.episodes %> episodes<% } %>
+          </p>
+          <p class="li-meta">
+            <span class="meta-bit"><%= d.releaseLabel %></span>
+            <span class="meta-bit"><%= d.network.join(', ') %></span>
+            <span class="meta-bit"><%= d.genres.join(', ') %></span>
+            <% if (d.cast && d.cast.length) { %><span class="meta-bit cast">Starring: <%= Array.isArray(d.cast) ? d.cast.join(', ') : d.cast %></span><% } %>
+          </p>
+          <% if (d.badges && d.badges.length) { %>
+          <p class="li-badges">
+            <% d.badges.forEach(function(b){ %><span class="badge"><%= b %></span><% }); %>
+          </p>
+          <% } %>
+        </header>
+        <div class="li-synopsis">
+          <% d.synopsis.forEach(function(p){ %><p><%= p %></p><% }); %>
+        </div>
+        <div class="li-extra">
+          <div class="li-watch">
+            <h3>Where to watch</h3>
+            <p>
+              <% d.international.forEach(function(w){ %><span class="w-plat"><%= w.platform %></span><% }); %>
+              <span class="w-plat domestic"><%= d.network.join(' / ') %></span>
+            </p>
+          </div>
+          <div class="li-highlights">
+            <h3>Key numbers</h3>
+            <ul>
+              <% d.highlights.slice(0, 3).forEach(function(h){ %><li><%= h %></li><% }); %>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </article>
+    <% }); %>
+    <% } %>
+
+    <aside class="list-footnote">
+      <p><strong>How to read the numbers:</strong> "Peak heat" is the platform popularity score used by Tencent Video / iQIYI / Youku / Mango TV (different platforms use different scales, so compare within a platform). Streaming availability varies by region — check your local catalog for English-subtitled releases.</p>
+    </aside>
+  </div>
+</section>

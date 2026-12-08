@@ -1,0 +1,10 @@
+# CDHL theme config
+nav:
+  - label: Home
+    url: /
+  - label: "2026 List"
+    url: /2026/
+  - label: "2025 List"
+    url: /2025/
+  - label: About
+    url: /#about

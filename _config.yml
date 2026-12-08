@@ -1,0 +1,21 @@
+# Hexo Configuration — Chinese Dramas
+title: Chinese Dramas
+subtitle: "Best Chinese Dramas by Year (2006–2026), Ranked"
+description: "Ranked annual watchlists of the best Chinese dramas from 2006 to 2026 — full English synopses, cast, Douban ratings and where to stream each title with English subtitles on WeTV, iQIYI, Netflix, Disney+, Youku, Mango TV and CCTV."
+keywords: chinese dramas, best chinese dramas, top chinese dramas, chinese drama list, cdrama, chinese tv series, where to watch chinese dramas, best chinese dramas 2026, chinese drama recommendations, cdrama rankings
+author: Chinese Dramas
+language: en
+timezone: "Asia/Shanghai"
+url: https://chinesedramas.bg5.net
+permalink: drama/:title/
+root: /
+theme: cdhl
+titlecase: false
+external_link:
+  enable: true
+marked:
+  breaks: true
+server:
+  port: 4000
+  compress: true
+  header: true

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<%- partial('partial/head') %>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="/">
+      <span class="logo-mark" aria-hidden="true">▶</span>
+      <span class="logo-text">Chinese<span class="logo-accent">Dramas</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <% for (var y = 2026; y >= 2020; y--) { %>
+      <a href="/<%= page.cfg.yearPaths[y] %>/"><%= y %></a>
+      <% } %>
+      <div class="nav-drop">
+        <a href="/#lists" class="nav-drop-toggle" aria-haspopup="true" aria-expanded="false">Older lists <span class="caret" aria-hidden="true">▾</span></a>
+        <div class="nav-drop-panel" role="menu">
+          <p class="nav-drop-h">Annual recommended list · 2006–2019</p>
+          <div class="nav-drop-grid">
+            <% for (var y2 = 2019; y2 >= 2006; y2--) { %>
+            <a role="menuitem" href="/<%= page.cfg.yearPaths[y2] %>/"><%= y2 %></a>
+            <% } %>
+          </div>
+        </div>
+      </div>
+      <a href="/#about">About</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div id="mobile-menu" class="mobile-menu" hidden>
+    <nav aria-label="Mobile navigation">
+      <a href="/">Home</a>
+      <p class="mm-h">Recent lists</p>
+      <div class="mm-grid">
+        <% for (var y3 = 2026; y3 >= 2020; y3--) { %>
+        <a href="/<%= page.cfg.yearPaths[y3] %>/"><%= y3 %></a>
+        <% } %>
+      </div>
+      <p class="mm-h">Older lists</p>
+      <div class="mm-grid">
+        <% for (var y4 = 2019; y4 >= 2006; y4--) { %>
+        <a href="/<%= page.cfg.yearPaths[y4] %>/"><%= y4 %></a>
+        <% } %>
+      </div>
+      <a href="/#about">About the lists</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<%- body %>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-cols">
+      <div>
+        <p class="footer-brand">Chinese<span class="logo-accent">Dramas</span></p>
+        <p>An independent editorial guide to the best Chinese TV dramas of every year, 2006–2026 — synopses, cast, ratings and where to watch with English subtitles.</p>
+      </div>
+      <div>
+        <p class="footer-h">Annual lists</p>
+        <a href="/<%= page.cfg.yearPaths[2026] %>/">The 2026 list (36 dramas)</a>
+        <a href="/<%= page.cfg.yearPaths[2025] %>/">The 2025 list (35 dramas)</a>
+        <a href="/#lists">All annual lists · 2006–2026</a>
+        <a href="/#about">About the lists</a>
+      </div>
+      <div>
+        <p class="footer-h">Site info</p>
+        <a href="/#about">Methodology &amp; sources</a>
+        <a href="/sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>Metadata compiled from public reports (Yunhe, Lighthouse, Maoyan, CVB/Enlightent ratings and platform popularity scores), December 2026. Poster artwork on this site is original generated art, not official key art. Synopses are original editorial write-ups. Availability of streaming platforms may vary by region — always check your local catalog.</p>
+      <p>© 2026 Chinese Dramas · Built with Hexo · Static site, no tracking.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

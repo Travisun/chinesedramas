@@ -1,0 +1,73 @@
+<section class="hero">
+  <div class="container">
+    <p class="hero-eyebrow">EDITORIAL WATCHLISTS · UPDATED 2026</p>
+    <h1>Find your next <span class="accent">Chinese drama</span></h1>
+    <p class="hero-sub"><%= page.cfg.intro %></p>
+    <div class="hero-actions">
+      <% page.years.slice(0, 3).forEach(function(y){ %>
+        <a class="btn btn-primary" href="/<%= y.slug %>/"><%= y.year %> list →</a>
+      <% }); %>
+      <a class="btn" href="/#lists">All lists · 2006–2026</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="lists" aria-labelledby="lists-h">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="lists-h">Recommended lists by year</h2>
+      <span class="section-sub">One carefully curated list per year — every entry fully annotated</span>
+    </div>
+    <div class="year-cards">
+      <% page.years.forEach(function(y) {
+           var list = page.dramas.filter(function(d){ return d.year === y.year; });
+           var topDouban = list.filter(function(d){ return d.douban; }).sort(function(a,b){ return b.douban - a.douban; })[0];
+           var thumbs = list.filter(function(d){ return d.rank && d.rank <= 3; });
+      %>
+      <a class="year-card" href="/<%= y.slug %>/">
+        <div class="year-card-thumbs">
+          <% thumbs.forEach(function(d){ %>
+          <span class="yc-thumb" style="background:linear-gradient(160deg,<%= d.color[0] %>,<%= d.color[1] %>)">
+            <% if (d.cover) { %>
+            <img src="<%= d.cover %>" alt="<%= d.nativeTitle %> poster" loading="lazy">
+            <% } else { %>
+            <i><%= d.nativeTitle %></i>
+            <% } %>
+            <b>#<%= d.rank %></b>
+          </span>
+          <% }); %>
+        </div>
+        <div class="year-card-body">
+          <p class="yc-year"><%= y.year %></p>
+          <h3><%= list.length %> recommended dramas</h3>
+          <p class="yc-summary"><%= y.summary %></p>
+          <% if (topDouban) { %><p class="yc-note">Best rated: <%= topDouban.title %> (★ <%= topDouban.douban.toFixed(1) %>)</p><% } %>
+          <span class="yc-cta">Open the <%= y.year %> list →</span>
+        </div>
+      </a>
+      <% }); %>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="about" aria-labelledby="about-h">
+  <div class="container about-wrap">
+    <div class="section-head">
+      <h2 id="about-h">About these lists</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-card">
+        <h3>How each list is built</h3>
+        <p>Every annual list blends platform popularity scores (the "heat" metrics used by Tencent Video, iQIYI, Youku and Mango TV), streaming market share (Yunhe), broadcast ratings (CVB/Enlightent) and Douban audience scores — with the exact metric noted at the top of each list. Reach and quality both matter.</p>
+      </div>
+      <div class="about-card">
+        <h3>What every entry tells you</h3>
+        <p>Each item carries a full editorial synopsis, native and English titles, cast, episode count, release window, original network, Douban score, platform heat and the key industry numbers — so you can decide whether it's your kind of show without leaving the page.</p>
+      </div>
+      <div class="about-card">
+        <h3>Data &amp; sources</h3>
+        <p>Metadata is compiled from public industry reports (Yunhe Data, Lighthouse, Maoyan, CVB, Enlightent). Synopses are original editorial write-ups, not translations. Poster art on this site is original generated artwork. Metadata fields are TMDB-compatible for future syncing.</p>
+      </div>
+    </div>
+  </div>
+</section>

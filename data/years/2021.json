@@ -1,0 +1,1426 @@
+[
+  {
+    "slug": "jue-xing-nian-dai",
+    "title": "The Age of Awakening",
+    "nativeTitle": "觉醒年代",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Feb 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 43,
+    "genres": [
+      "Historical",
+      "Drama"
+    ],
+    "network": [
+      "CCTV-1"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 9.3,
+    "cast": [
+      "Yu Hewei",
+      "Zhang Wanyi",
+      "Ma Shaohua"
+    ],
+    "synopsis": [
+      "The decade from New Youth magazine to the Party's founding, told through Chen Duxiu, Li Dazhao and a generation arguing China into modernity — the rare main-melody drama that became a youth phenomenon."
+    ],
+    "highlights": [
+      "Douban 9.3 — the highest-rated drama of 2021",
+      "Swept the Magnolia awards"
+    ],
+    "color": [
+      "#5a7a1f",
+      "#2f4a0f"
+    ],
+    "tmdbId": null,
+    "rank": 1
+  },
+  {
+    "slug": "shan-hai-qing",
+    "title": "Minning Town",
+    "nativeTitle": "山海情",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Jan 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 23,
+    "genres": [
+      "Period",
+      "Drama"
+    ],
+    "network": [
+      "Zhejiang TV",
+      "Dragon TV",
+      "Ningxia TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 9.2,
+    "cast": [
+      "Zhang Jiayi",
+      "Huang Xuan",
+      "Yan Ni"
+    ],
+    "synopsis": [
+      "Ningxia villagers relocate from the mountains to a salt-flat town and build a life out of sand, mushrooms and stubborn hope — poverty alleviation as human comedy."
+    ],
+    "highlights": [
+      "Douban 9.2 — the year's most-loved drama"
+    ],
+    "color": [
+      "#7a1f2b",
+      "#4a0f16"
+    ],
+    "tmdbId": null,
+    "rank": 2
+  },
+  {
+    "slug": "gong-xun",
+    "title": "Medal of the Republic",
+    "nativeTitle": "功勋",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Sep 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 48,
+    "genres": [
+      "Biopic",
+      "Anthology"
+    ],
+    "network": [
+      "Dragon TV",
+      "BTV",
+      "Jiangsu TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 9,
+    "cast": [
+      "Zheng Xiaolong",
+      "Lei Jiayin",
+      "Huang Xiaoming"
+    ],
+    "synopsis": [
+      "Eight medal-winning lives — Yuan Longping's rice, Li Yannian's trenches, Tu Youyou's artemisinin — each told as a self-contained cinematic chapter."
+    ],
+    "highlights": [
+      "Douban 9.0 — the anthology's gold standard"
+    ],
+    "color": [
+      "#4a2b7a",
+      "#1f0f4a"
+    ],
+    "tmdbId": null,
+    "rank": 3
+  },
+  {
+    "slug": "yu-ci-xiao-wu-zuo",
+    "title": "The Imperial Coroner",
+    "nativeTitle": "御赐小仵作",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Apr 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 36,
+    "genres": [
+      "Historical",
+      "Mystery"
+    ],
+    "network": [
+      "Tencent Video"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 8.8,
+    "cast": [
+      "Su Xiaotong",
+      "Wang Ziqi"
+    ],
+    "synopsis": [
+      "A Tang-dynasty girl legally becomes the empire's first female coroner, solving cases with anatomy and wits alongside a cold prince — tiny budget, perfect execution."
+    ],
+    "highlights": [
+      "Douban 8.8 — the little-budget miracle of 2021"
+    ],
+    "color": [
+      "#3a5a7a",
+      "#12253a"
+    ],
+    "tmdbId": null,
+    "rank": 4
+  },
+  {
+    "slug": "shan-he-ling",
+    "title": "Word of Honor",
+    "nativeTitle": "山河令",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Feb 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 36,
+    "genres": [
+      "Wuxia",
+      "Drama"
+    ],
+    "network": [
+      "Youku"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 8.6,
+    "cast": [
+      "Zhang Zhehan",
+      "Gong Jun"
+    ],
+    "synopsis": [
+      "The leader of a ghost valley and a dying sect chief trade betrayals, wine and loyalty across a jianghu being poisoned — the year's biggest wuxia fandom storm."
+    ],
+    "highlights": [
+      "Douban 8.6 — the wuxia cult hit of the year"
+    ],
+    "color": [
+      "#176b4c",
+      "#0f4a35"
+    ],
+    "tmdbId": null,
+    "rank": 5
+  },
+  {
+    "slug": "wo-zai-ta-xiang-ting-de-hao",
+    "title": "Nothing But You",
+    "nativeTitle": "我在他乡挺好的",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Jul 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 24,
+    "genres": [
+      "Urban",
+      "Drama"
+    ],
+    "network": [
+      "Tencent Video",
+      "Hunan TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 8,
+    "cast": [
+      "Zhou Yutong",
+      "Bai Yufan",
+      "Ma Sichao"
+    ],
+    "synopsis": [
+      "Four young women share Beijing rent, jobs and one friend's suicide that reframes everything — the most honest drama about living alone in a big city."
+    ],
+    "highlights": [
+      "Douban 8.0 — the year's most moving urban drama"
+    ],
+    "color": [
+      "#7a5a1f",
+      "#4a320f"
+    ],
+    "tmdbId": null,
+    "rank": 6
+  },
+  {
+    "slug": "hua-deng-chu-shang",
+    "title": "Light the Night",
+    "nativeTitle": "华灯初上",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Nov 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 24,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "network": [
+      "Netflix (Taiwan)"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7.8,
+    "cast": [
+      "Ruby Lin",
+      "Yvonne Hsu",
+      "Cheryl Yang"
+    ],
+    "synopsis": [
+      "A Taipei club madam is found dead and every hostess, lover and regular is a suspect — three seasons of 1980s neon noir with Taiwan's best cast."
+    ],
+    "highlights": [
+      "Netflix's biggest Chinese-language investment of 2021"
+    ],
+    "color": [
+      "#7a3a1f",
+      "#4a1a0f"
+    ],
+    "tmdbId": null,
+    "rank": 7
+  },
+  {
+    "slug": "zhou-sheng-ru-gu",
+    "title": "One and Only",
+    "nativeTitle": "周生如故",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Aug 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 24,
+    "genres": [
+      "Historical",
+      "Tragedy"
+    ],
+    "network": [
+      "Tencent Video"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7.5,
+    "cast": [
+      "Ren Jialun",
+      "Bai Lu"
+    ],
+    "synopsis": [
+      "A loyal general and his childhood betrothed love each other perfectly and tragically, decades apart — the tragedy that made 'One and Only' a two-part phenomenon."
+    ],
+    "highlights": [
+      "The year's most heartbreaking costume tragedy"
+    ],
+    "color": [
+      "#6b1f5a",
+      "#3a0f33"
+    ],
+    "tmdbId": null,
+    "rank": 8
+  },
+  {
+    "slug": "qiao-jia-de-er-nv",
+    "title": "The Bond",
+    "nativeTitle": "乔家的儿女",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Aug 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 36,
+    "genres": [
+      "Family",
+      "Drama"
+    ],
+    "network": [
+      "Jiangsu TV",
+      "Zhejiang TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7.5,
+    "cast": [
+      "Bai Yu",
+      "Song Zuer",
+      "Mao Xiaotong"
+    ],
+    "synopsis": [
+      "Five motherless siblings raise each other through 1990s Nanjing while their gambler father drifts in and out — a family saga of quiet, endless resilience."
+    ],
+    "highlights": [
+      "Bai Yu's family-saga anchor"
+    ],
+    "color": [
+      "#2b4a7a",
+      "#0f1f4a"
+    ],
+    "tmdbId": null,
+    "rank": 9
+  },
+  {
+    "slug": "si-teng",
+    "title": "Rattan",
+    "nativeTitle": "司藤",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Mar 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 30,
+    "genres": [
+      "Fantasy",
+      "Romance"
+    ],
+    "network": [
+      "Youku"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7.5,
+    "cast": [
+      "Jing Tian",
+      "Zhang Binbin"
+    ],
+    "synopsis": [
+      "A dormant alien queen wakes in modern Chongqing and hires the last descendant of the clan that sealed her — glossy, stylish fantasy with real production flair."
+    ],
+    "highlights": [
+      "Jing Tian's fantasy comeback"
+    ],
+    "color": [
+      "#1f7a5a",
+      "#0f4a35"
+    ],
+    "tmdbId": null,
+    "rank": 10
+  },
+  {
+    "slug": "xiao-she-de",
+    "title": "A Little Mood for Love",
+    "nativeTitle": "小舍得",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Apr 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 42,
+    "genres": [
+      "Family",
+      "Drama"
+    ],
+    "network": [
+      "Dragon TV",
+      "CCTV-8"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7.5,
+    "cast": [
+      "Song Jia",
+      "Jiang Xin",
+      "Zhang Guoli"
+    ],
+    "synopsis": [
+      "Two families push their children through the oxbridge-style gauntlet of primary school — education anxiety dissected with surgical honesty."
+    ],
+    "highlights": [
+      "The 'Xiaohuanxi' education-trilogy chapter"
+    ],
+    "color": [
+      "#5a7a1f",
+      "#2f4a0f"
+    ],
+    "tmdbId": null,
+    "rank": 11
+  },
+  {
+    "slug": "ni-ju",
+    "title": "Danger Zone",
+    "nativeTitle": "逆局",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Sep 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 24,
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "network": [
+      "iQIYI (Taiwan)"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7.5,
+    "cast": [
+      "Vic Chou",
+      "Alyssa Chia",
+      "Christopher Lee"
+    ],
+    "synopsis": [
+      "A disgraced lawyer in prison for a massacre helps police profile a new serial killer whose murders copy his own — Taiwan's slickest streaming crime thriller."
+    ],
+    "highlights": [
+      "Vic Chou's prison-savant thriller"
+    ],
+    "color": [
+      "#7a1f2b",
+      "#4a0f16"
+    ],
+    "tmdbId": null,
+    "rank": 12
+  },
+  {
+    "slug": "xing-kong-xia-de-ren-yi",
+    "title": "The Age of Healing",
+    "nativeTitle": "星空下的仁医",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Oct 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 25,
+    "genres": [
+      "Medical",
+      "Drama"
+    ],
+    "network": [
+      "TVB (Hong Kong)"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7.5,
+    "cast": [
+      "Sisley Choi",
+      "Kenneth Ma",
+      "Mandy Wong"
+    ],
+    "synopsis": [
+      "Pediatric surgeons fight for tiny patients and hospital politics — TVB's warmest medical drama in years."
+    ],
+    "highlights": [
+      "TVB's 2021 medical flagship"
+    ],
+    "color": [
+      "#4a2b7a",
+      "#1f0f4a"
+    ],
+    "tmdbId": null,
+    "rank": 13
+  },
+  {
+    "slug": "sao-hei-feng-bao",
+    "title": "Crime Crackdown",
+    "nativeTitle": "扫黑风暴",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Aug 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 28,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "network": [
+      "Tencent Video",
+      "CCTV-8"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7.5,
+    "cast": [
+      "Sun Honglei",
+      "Zhang Yixing",
+      "Liu Yijun"
+    ],
+    "synopsis": [
+      "A central inspection team descends on Lvteng City, where a business empire hides fourteen years of bodies — based on real organized-crime cases."
+    ],
+    "highlights": [
+      "Sun Honglei's anti-crime comeback"
+    ],
+    "color": [
+      "#3a5a7a",
+      "#12253a"
+    ],
+    "tmdbId": null,
+    "rank": 14
+  },
+  {
+    "slug": "xue-zhong-han-dao-xing",
+    "title": "A Feudal Lord's Journey",
+    "nativeTitle": "雪中悍刀行",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Dec 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 38,
+    "genres": [
+      "Fantasy",
+      "Epic"
+    ],
+    "network": [
+      "Tencent Video"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 6.5,
+    "cast": [
+      "Zhang Ruoyun",
+      "Li Gengxi",
+      "Hu Jun"
+    ],
+    "synopsis": [
+      "A reluctant northern heir inherits three hundred thousand cavalry and a dead mother's secrets — the year's biggest fantasy novel adaptation."
+    ],
+    "highlights": [
+      "Zhang Ruoyun's Xu Fengnian era"
+    ],
+    "color": [
+      "#176b4c",
+      "#0f4a35"
+    ],
+    "tmdbId": null,
+    "rank": 15
+  },
+  {
+    "slug": "feng-qi-luo-yang",
+    "title": "Wind Blows in Luoyang",
+    "nativeTitle": "风起洛阳",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Dec 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 39,
+    "genres": [
+      "Historical",
+      "Mystery"
+    ],
+    "network": [
+      "iQIYI"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 6.5,
+    "cast": [
+      "Huang Xuan",
+      "Wang Yibo",
+      "Song Qian"
+    ],
+    "synopsis": [
+      "An aristocrat, a badu guard and an assassin-cum-bride race a conspiracy beneath Luoyang's Tang-era markets — the year's most lavish mystery epic."
+    ],
+    "highlights": [
+      "iQIYI's Luoyang-universe flagship"
+    ],
+    "color": [
+      "#7a5a1f",
+      "#4a320f"
+    ],
+    "tmdbId": null,
+    "rank": 16
+  },
+  {
+    "slug": "jin-xin-si-yu",
+    "title": "The Sword and the Brocade",
+    "nativeTitle": "锦心似玉",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Feb 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 45,
+    "genres": [
+      "Historical",
+      "Romance"
+    ],
+    "network": [
+      "Tencent Video"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 6.5,
+    "cast": [
+      "Wallace Chung",
+      "Tan Songyun"
+    ],
+    "synopsis": [
+      "A widowed marquis and his eleventh wife negotiate love, heirs and household politics with modern hearts — domestic palace drama done gently."
+    ],
+    "highlights": [
+      "Tan Songyun's household-politics hit"
+    ],
+    "color": [
+      "#7a3a1f",
+      "#4a1a0f"
+    ],
+    "tmdbId": null,
+    "rank": 17
+  },
+  {
+    "slug": "zhui-xu",
+    "title": "My Dear Brothers",
+    "nativeTitle": "赘婿",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Feb 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 36,
+    "genres": [
+      "Costume",
+      "Comedy"
+    ],
+    "network": [
+      "iQIYI"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 6.8,
+    "cast": [
+      "Guo Qilin",
+      "Song Yi"
+    ],
+    "synopsis": [
+      "A modern finance soul wakes as a live-in son-in-law in a Song-dynasty silk merchant family and builds an empire with wok economics — the year's funniest costume comedy."
+    ],
+    "highlights": [
+      "iQIYI's spring ratings champion"
+    ],
+    "color": [
+      "#6b1f5a",
+      "#3a0f33"
+    ],
+    "tmdbId": null,
+    "rank": 18
+  },
+  {
+    "slug": "dou-luo-da-lu-2021",
+    "title": "Douluo Continent",
+    "nativeTitle": "斗罗大陆",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Feb 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 40,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "network": [
+      "Tencent Video"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 5.5,
+    "cast": [
+      "Xiao Zhan",
+      "Wu Xuanyi"
+    ],
+    "synopsis": [
+      "Tang San reborn in the spirit-hunter world builds the strongest generation — Xiao Zhan's flagship fantasy adaptation."
+    ],
+    "highlights": [
+      "Xiao Zhan's Douluo era"
+    ],
+    "color": [
+      "#2b4a7a",
+      "#0f1f4a"
+    ],
+    "tmdbId": null,
+    "rank": 19
+  },
+  {
+    "slug": "shang-yang-fu",
+    "title": "Monarch Industry",
+    "nativeTitle": "上阳赋",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Jan 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 68,
+    "genres": [
+      "Historical",
+      "Epic"
+    ],
+    "network": [
+      "Web"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 5.5,
+    "cast": [
+      "Zhang Ziyi",
+      "Zhou Yiwei"
+    ],
+    "synopsis": [
+      "A princess's marriage becomes a hostage exchange between imperial clans, and she learns to rule instead of being ruled — Zhang Ziyi's TV debut."
+    ],
+    "highlights": [
+      "Zhang Ziyi's television debut"
+    ],
+    "color": [
+      "#1f7a5a",
+      "#0f4a35"
+    ],
+    "tmdbId": null,
+    "rank": 20
+  },
+  {
+    "slug": "chang-ge-xing",
+    "title": "The Long Ballad",
+    "nativeTitle": "长歌行",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Apr 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 49,
+    "genres": [
+      "Historical",
+      "Adventure"
+    ],
+    "network": [
+      "Tencent Video"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 5.5,
+    "cast": [
+      "Dilraba Dilmurat",
+      "Wu Lei"
+    ],
+    "synopsis": [
+      "A Tang princess survives a coup and builds her own army against her former best friend — Dilraba and Wu Lei's biggest IP pairing."
+    ],
+    "highlights": [
+      "Dilraba and Wu Lei's IP pairing"
+    ],
+    "color": [
+      "#5a7a1f",
+      "#2f4a0f"
+    ],
+    "tmdbId": null,
+    "rank": 21
+  },
+  {
+    "slug": "qian-gu-jue-chen",
+    "title": "Ancient Love Poetry",
+    "nativeTitle": "千古玦尘",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Jun 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 49,
+    "genres": [
+      "Xianxia",
+      "Romance"
+    ],
+    "network": [
+      "Tencent Video"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 5.5,
+    "cast": [
+      "Zhou Dongyu",
+      "Xu Kai"
+    ],
+    "synopsis": [
+      "A high goddess and her disciple love, die and forget each other across four lifetimes — Zhou Dongyu's streaming-era xianxia."
+    ],
+    "highlights": [
+      "Zhou Dongyu's xianxia debut"
+    ],
+    "color": [
+      "#7a1f2b",
+      "#4a0f16"
+    ],
+    "tmdbId": null,
+    "rank": 22
+  },
+  {
+    "slug": "yi-sheng-yi-shi",
+    "title": "Forever and Ever",
+    "nativeTitle": "一生一世",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Sep 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 32,
+    "genres": [
+      "Urban",
+      "Romance"
+    ],
+    "network": [
+      "iQIYI"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7,
+    "cast": [
+      "Ren Jialun",
+      "Bai Lu"
+    ],
+    "synopsis": [
+      "The modern half of 'One and Only': a chemistry professor and a voice actress meet again, remember nothing, and love anyway."
+    ],
+    "highlights": [
+      "The 'One and Only' modern companion"
+    ],
+    "color": [
+      "#4a2b7a",
+      "#1f0f4a"
+    ],
+    "tmdbId": null,
+    "rank": 23
+  },
+  {
+    "slug": "shuang-jing",
+    "title": "Double Mirror",
+    "nativeTitle": "双镜",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Aug 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 20,
+    "genres": [
+      "Mystery",
+      "Drama"
+    ],
+    "network": [
+      "Web"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7,
+    "cast": [
+      "Zhang Nan",
+      "Zhou Ye"
+    ],
+    "synopsis": [
+      "Two women — a novelist and a ghostwriter with secrets — solve a murder that implicates them both, in Taiwan's moodiest thriller miniseries."
+    ],
+    "highlights": [
+      "The year's most-discussed thriller double-hander"
+    ],
+    "color": [
+      "#3a5a7a",
+      "#12253a"
+    ],
+    "tmdbId": null,
+    "rank": 24
+  },
+  {
+    "slug": "qi-gong-zhu",
+    "title": "The Seven Princesses",
+    "nativeTitle": "七公主",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Aug 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 20,
+    "genres": [
+      "Family",
+      "Drama"
+    ],
+    "network": [
+      "TVB (Hong Kong)"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7,
+    "cast": [
+      "Priscilla Wong",
+      "Sisley Choi",
+      "Jeana Ho"
+    ],
+    "synopsis": [
+      "Seven half-sisters gather for their father's funeral and reopen twenty years of secrets — TVB's sharpest family drama in years."
+    ],
+    "highlights": [
+      "TVB's all-female ensemble hit"
+    ],
+    "color": [
+      "#176b4c",
+      "#0f4a35"
+    ],
+    "tmdbId": null,
+    "rank": 25
+  },
+  {
+    "slug": "shuang-shi-chong-fei-3",
+    "title": "The Eternal Love 3",
+    "nativeTitle": "双世宠妃3",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Nov 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 24,
+    "genres": [
+      "Time-travel",
+      "Romance"
+    ],
+    "network": [
+      "Tencent Video"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 6,
+    "cast": [
+      "Xing Zhaolin",
+      "Liang Jie"
+    ],
+    "synopsis": [
+      "The third lifetime: Qu Tan'er and Mo Liancheng's romance resets with amnesia, parallel worlds and the same old sparks."
+    ],
+    "highlights": [
+      "The franchise's third season"
+    ],
+    "color": [
+      "#7a5a1f",
+      "#4a320f"
+    ],
+    "tmdbId": null,
+    "rank": 26
+  },
+  {
+    "slug": "chen-shui-hua-yuan",
+    "title": "Sleepless Garden",
+    "nativeTitle": "沉睡花园",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Dec 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 36,
+    "genres": [
+      "Urban",
+      "Romance"
+    ],
+    "network": [
+      "Hunan TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 5.5,
+    "cast": [
+      "Gong Jun",
+      "Qiao Xin"
+    ],
+    "synopsis": [
+      "A psychology podcaster helps a traumatized illustrator reclaim her memory — therapy-flavored romance with Gong Jun's post-'Word of Honor' charm."
+    ],
+    "highlights": [
+      "Gong Jun's post-Word-of-Honor romance"
+    ],
+    "color": [
+      "#7a3a1f",
+      "#4a1a0f"
+    ],
+    "tmdbId": null,
+    "rank": 27
+  },
+  {
+    "slug": "nv-xin-li-shi",
+    "title": "Psychologist",
+    "nativeTitle": "女心理师",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Nov 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 40,
+    "genres": [
+      "Urban",
+      "Drama"
+    ],
+    "network": [
+      "Youku"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 5.5,
+    "cast": [
+      "Yang Zi",
+      "Jing Chao"
+    ],
+    "synopsis": [
+      "A psychologist counsels cases while confronting her own family's buried crisis — Yang Zi's therapy-drama with real clinical detail."
+    ],
+    "highlights": [
+      "Yang Zi's psychology drama"
+    ],
+    "color": [
+      "#6b1f5a",
+      "#3a0f33"
+    ],
+    "tmdbId": null,
+    "rank": 28
+  },
+  {
+    "slug": "tu-wei",
+    "title": "Breakout",
+    "nativeTitle": "突围",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Oct 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 45,
+    "genres": [
+      "Business",
+      "Drama"
+    ],
+    "network": [
+      "Hunan TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 5.5,
+    "cast": [
+      "Jin Dong",
+      "Yan Ni",
+      "Qin Lan"
+    ],
+    "synopsis": [
+      "A state-owned energy group's corruption trial-by-boardroom — the companion piece to 'In the Name of the People' with Jin Dong at the center."
+    ],
+    "highlights": [
+      "The 'People' universe business sequel"
+    ],
+    "color": [
+      "#2b4a7a",
+      "#0f1f4a"
+    ],
+    "tmdbId": null,
+    "rank": 29
+  },
+  {
+    "slug": "da-lang-tao-sha",
+    "title": "The Great Wave",
+    "nativeTitle": "大浪淘沙",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "May 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 40,
+    "genres": [
+      "Historical",
+      "Drama"
+    ],
+    "network": [
+      "CCTV-1"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7.5,
+    "cast": [
+      "Hai Qing",
+      "Chen Jianbin"
+    ],
+    "synopsis": [
+      "From 1921's thirteen delegates to the Party's first decades — the anniversary drama with the most human-scale ensemble."
+    ],
+    "highlights": [
+      "CCTV-1's 2021 anniversary production"
+    ],
+    "color": [
+      "#1f7a5a",
+      "#0f4a35"
+    ],
+    "tmdbId": null,
+    "rank": 30
+  },
+  {
+    "slug": "guang-mang",
+    "title": "Light of Glory",
+    "nativeTitle": "光芒",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Nov 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 40,
+    "genres": [
+      "Period",
+      "Business"
+    ],
+    "network": [
+      "Hunan TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 6,
+    "cast": [
+      "Zhang Xincheng",
+      "Cai Wenjing"
+    ],
+    "synopsis": [
+      "A Republican-era bank clerk builds a financial empire against warlords and currency chaos — Zhang Xincheng's period business drama."
+    ],
+    "highlights": [
+      "Zhang Xincheng's 2021 period lead"
+    ],
+    "color": [
+      "#5a7a1f",
+      "#2f4a0f"
+    ],
+    "tmdbId": null,
+    "rank": 31
+  },
+  {
+    "slug": "pei-ni-zhu-feng-fei-xiang",
+    "title": "On Your Mark",
+    "nativeTitle": "陪你逐风飞翔",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Jan 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 36,
+    "genres": [
+      "Youth",
+      "Sports"
+    ],
+    "network": [
+      "Dragon TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 5.5,
+    "cast": [
+      "Song Zuer",
+      "Wang Anyu"
+    ],
+    "synopsis": [
+      "A speed-skating girl and her rival-turned-coach chase Olympic dreams with romance in the draft."
+    ],
+    "highlights": [
+      "Song Zuer's sports-romance hit"
+    ],
+    "color": [
+      "#7a1f2b",
+      "#4a0f16"
+    ],
+    "tmdbId": null,
+    "rank": 32
+  },
+  {
+    "slug": "guang-rong-yu-meng-xiang",
+    "title": "Glorious Dreams",
+    "nativeTitle": "光荣与梦想",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "May 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 40,
+    "genres": [
+      "Historical",
+      "Epic"
+    ],
+    "network": [
+      "Hunan TV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 7,
+    "cast": [
+      "Hou Jingjian",
+      "Tong Rui"
+    ],
+    "synopsis": [
+      "From the Long March to the founding of New China in forty sweeping episodes — the anniversary's grandest history retelling."
+    ],
+    "highlights": [
+      "Hunan TV's anniversary epic"
+    ],
+    "color": [
+      "#4a2b7a",
+      "#1f0f4a"
+    ],
+    "tmdbId": null,
+    "rank": 33
+  },
+  {
+    "slug": "jin-ji-gong-guan",
+    "title": "PR Crisis",
+    "nativeTitle": "紧急公关",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Jan 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 45,
+    "genres": [
+      "Urban",
+      "Drama"
+    ],
+    "network": [
+      "Dragon TV",
+      "BTV"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 4.5,
+    "cast": [
+      "Huang Xiaoming",
+      "Cai Wenjing"
+    ],
+    "synopsis": [
+      "A crisis-management firm defuses corporate scandals one public-relations war at a time — Huang Xiaoming's workplace drama."
+    ],
+    "highlights": [
+      "Huang Xiaoming's 2021 workplace drama"
+    ],
+    "color": [
+      "#3a5a7a",
+      "#12253a"
+    ],
+    "tmdbId": null,
+    "rank": 34
+  },
+  {
+    "slug": "ling-yu",
+    "title": "The World of Fantasy",
+    "nativeTitle": "灵域",
+    "year": 2021,
+    "country": "China",
+    "releaseLabel": "Jan 2021",
+    "dateKnown": true,
+    "status": "Completed",
+    "episodes": 36,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "network": [
+      "iQIYI"
+    ],
+    "international": [
+      {
+        "platform": "WeTV / iQIYI Intl"
+      }
+    ],
+    "douban": 5.5,
+    "cast": [
+      "Fan Chengcheng",
+      "Cheng Xiao"
+    ],
+    "synopsis": [
+      "An amnesiac warrior trains in a spirit realm where demons wear human faces — Fan Chengcheng's genre debut."
+    ],
+    "highlights": [
+      "Fan Chengcheng's genre debut"
+    ],
+    "color": [
+      "#176b4c",
+      "#0f4a35"
+    ],
+    "tmdbId": null,
+    "rank": 35
+  }
+]
